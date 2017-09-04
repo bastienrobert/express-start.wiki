@@ -1,6 +1,3 @@
-# Deprecated
-## Models are deprecated so methods between controllers & models are deprecated too
-
 First, import controller let in routes :
 ```let controllers = require(global.controllers)```
 
@@ -14,7 +11,7 @@ It will call the method index you defined, like it :
 index(req, res) {
   models.Test.findAll().then(function(DB_REQ_VALUE) {
     res.render('test/index', {
-      tests: DB_REQ_VALUE
+      tests: DB_REQUEST
     })
   })
 }
