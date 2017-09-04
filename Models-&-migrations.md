@@ -1,10 +1,7 @@
-# Deprecated
-## We are currently thinking about a new models & migrations management system
-
-For the moment, Express-start uses sequelize to generate migrations & models.
+Express-start uses sequelize to generate migrations & models.
 Database configuration (depends on ENV) is located @ config/sequelize.json.
 
-It's recommend to use sqlite3 in dev & pgsql in production (because for Heroku deployment).
+It's recommend to use sqlite3 in dev & pgsql in production (because for Heroku & other PaaS deployment).
 
 To generate a model and his own migration :
 ```
